@@ -1,0 +1,24 @@
+{
+  "app_name": "Keystack",
+  "package_name": "codex-cardputer",
+  "version": "0.0.5~beta1",
+  "description": "Keyboard-first Codex client for CardputerZero",
+
+  "store": {
+    "summary": "Run Codex from a keyboard-first CardputerZero app.",
+    "description": "Work with Codex on your CardputerZero or connect to a paired computer over SSH.",
+    "categories": ["AI"],
+    "screenshots": [],
+    "icon": "assets/images/codex-cardputer.png",
+    "license": "MIT",
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": true,
+      "additional_hardware": false,
+      "background_service": false,
+      "external_display": false
+    }
+  }
+}
