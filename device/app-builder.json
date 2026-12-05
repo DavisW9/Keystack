@@ -2,11 +2,11 @@
   "app_name": "Keystack",
   "package_name": "codex-cardputer",
   "version": "0.0.5~beta1",
-  "description": "Keyboard-first Codex client for CardputerZero",
+  "description": "A keyboard-first Codex client for CardputerZero, currently in beta.",
 
   "store": {
-    "summary": "Run Codex from a keyboard-first CardputerZero app.",
-    "description": "Work with Codex on your CardputerZero or connect to a paired computer over SSH.",
+    "summary": "A keyboard-first Codex client for CardputerZero, currently in beta.",
+    "description": "Keystack brings Codex sessions to CardputerZero. Work in a project on the device or connect to a paired computer over SSH, with streaming responses, session history, and approval prompts. Keystack is in beta and some workflows still need end-to-end verification.",
     "categories": ["AI"],
     "screenshots": [],
     "icon": "assets/images/codex-cardputer.png",

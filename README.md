@@ -1,11 +1,17 @@
 # Keystack
 
-A keyboard-first Codex client for the M5Stack CardputerZero. The app is built
-with the official CardputerZero LVGL template and installs into APPLaunch. It
-can run the Codex app-server on the device or connect to a computer over SSH.
+**Keystack is a keyboard-first Codex client for the M5Stack CardputerZero.**
 
-This is a test release. Local sign-in, a complete on-device task, remote pairing
-on real hardware, and App Store review still need end-to-end verification.
+Keystack brings Codex sessions to the CardputerZero's small screen and keyboard.
+Start conversations in a project on the device, or connect to a paired computer
+over SSH and work in a project there. The app supports streaming responses,
+session history, turn interruption, and approval prompts, with a QR code for
+device sign-in. Sessions and project files stay on the machine running Codex.
+
+**Beta:** Keystack is under active development and is not yet a final release.
+Some workflows, including a complete on-device coding task and remote pairing on
+real hardware, still need end-to-end verification. The app has not yet completed
+CardputerZero App Store review.
 
 ## Using the app
 
@@ -77,3 +83,9 @@ preview screenshot is written.
 The official Codex binary is not bundled. This project is an independent
 client; account access, usage limits, and Codex settings are managed by the
 user's Codex installation.
+
+## License
+
+Keystack is available under the [MIT License](LICENSE). The CardputerZero
+template retains its original [license notice](device/LICENSE); bundled fonts
+have their own [license notice](device/assets/fonts/LICENSE.txt).
