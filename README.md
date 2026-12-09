@@ -10,8 +10,14 @@ device sign-in. Sessions and project files stay on the machine running Codex.
 
 **Beta:** Keystack is under active development and is not yet a final release.
 Some workflows, including a complete on-device coding task and remote pairing on
-real hardware, still need end-to-end verification. The app has not yet completed
-CardputerZero App Store review.
+real hardware, still need end-to-end verification. The beta has been approved
+for distribution through the CardputerZero App Store.
+
+## Installation
+
+Install Keystack from the [CardputerZero Store](https://cardputer.cc/#/apps/KEYS),
+or find it in the Store on your device using share code **`KEYS`**. The current
+Store release is `0.0.5-beta1` (package `codex-cardputer`).
 
 ## Using the app
 
